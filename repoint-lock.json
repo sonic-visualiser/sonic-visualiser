@@ -4,13 +4,13 @@
       "pin": "44c2487763eb248a933e9eff9169cfadee375009"
     },
     "svcore": {
-      "pin": "a65efa547c9003dc7b917b5ace635a9a1b3cafbc"
+      "pin": "8132037125906510d0c1cdd5608b8a4b8345e7db"
     },
     "svgui": {
-      "pin": "77a9f4c648d3f72483d63a4392a1c7471652d400"
+      "pin": "ac11693c9a8dd2b1666394938c09d63a580bfb19"
     },
     "svapp": {
-      "pin": "9c6d2067b85b988392a6db9cef2c939bf30cf567"
+      "pin": "8232eeace8a0c914c6ebc8d379e2cf694ac47956"
     },
     "checker": {
       "pin": "5ba274674cf9cbe1eafa2243e1356b2076c3dbd7"
