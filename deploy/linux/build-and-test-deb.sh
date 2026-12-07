@@ -28,7 +28,7 @@ cat "$dockerdir"/Dockerfile_test_deb.in | \
     perl -p -e "s/\[\[RELEASE\]\]/$version/g" > \
          "$dockerdir"/Dockerfile_test_deb.gen
 
-fgrep 'hg.sr.ht' ~/.ssh/known_hosts > "$dockerdir"/known_hosts
+grep -F 'hg.sr.ht' ~/.ssh/known_hosts > "$dockerdir"/known_hosts
 cp ~/.ssh/id_rsa_build "$dockerdir"/id_rsa_build
 chmod 600 "$dockerdir"/known_hosts "$dockerdir"/id_rsa_build
 trap "rm $dockerdir/known_hosts $dockerdir/id_rsa_build" 0
