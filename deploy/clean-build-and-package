@@ -15,10 +15,9 @@ echo
 if [ -d /Applications ]; then
 
     archs="x86_64 arm64"
-    
-    qtdir_x86_64="/Users/cannam/Qt/6.7.2/macos"
 
-    qtdir_arm64="$qtdir_x86_64"
+    qtdir_arm64="$HOME/Qt/6.12.1/macos"
+    qtdir_x86_64="$qtdir_arm64"
 
     echo "Proceed to rebuild, package, and sign version $version of $full_name using:"
     for arch in $archs; do
