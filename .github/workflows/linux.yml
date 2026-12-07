@@ -24,9 +24,9 @@ jobs:
       run: |
         mkdir -p tmp/rubberband
         cd tmp/rubberband
-        wget https://breakfastquay.com/files/releases/rubberband-3.3.0.tar.bz2
-        tar xvjf rubberband-3.3.0.tar.bz2
-        cd rubberband-3.3.0
+        wget https://breakfastquay.com/files/releases/rubberband-4.0.0.tar.bz2
+        tar xvjf rubberband-4.0.0.tar.bz2
+        cd rubberband-4.0.0
         meson setup build --buildtype release
         ninja -C build
         sudo ninja -C build install
