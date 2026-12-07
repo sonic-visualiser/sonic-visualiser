@@ -20,7 +20,7 @@ xcrun notarytool submit \
     "$dmg" \
     --apple-id "$user" \
     --team-id "$team_id" \
-    --keychain-profile notarytool-cannam \
+    --keychain-profile notarytool \
     --wait --progress
 
 echo
