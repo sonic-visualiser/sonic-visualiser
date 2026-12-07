@@ -1,4 +1,15 @@
 
+Changes in Sonic Visualiser v5.2.2 (8 Dec 2026) since the previous release 5.2.1:
+
+ - Fix hang on exporting certain models as data
+
+ - Fix non-responsive format dialogs when opening several CSV files
+   in one go (and add filename to each CSV format dialog)
+
+ - Fix failure to refresh all panes immediately when resizing the
+   window on Mac
+
+
 Changes in Sonic Visualiser v5.2.1 (21 Mar 2025) since the previous release 5.2:
 
  - Fix hang on exporting an image or SVG during interactive use
