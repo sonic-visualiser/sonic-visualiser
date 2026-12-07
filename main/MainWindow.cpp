@@ -289,7 +289,7 @@ MainWindow::MainWindow(AudioMode audioMode, MIDIMode midiMode, bool withOSCSuppo
 
     SVDEBUG << "MainWindow: Creating menus and toolbars" << endl;
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     // Mac doesn't align menu labels when icons are shown: result is messy
     QApplication::setAttribute(Qt::AA_DontShowIconsInMenus);
     setIconsVisibleInMenus(false);
@@ -1125,7 +1125,7 @@ MainWindow::setupViewMenu()
 
     menu->addSeparator();
 
-#ifndef Q_OS_MAC
+#ifndef Q_OS_MACOS
     // Only on non-Mac platforms -- on the Mac this interacts very
     // badly with the "native" full-screen mode
     action = new QAction(tr("Go Full-Screen"), this);
@@ -2491,7 +2491,7 @@ MainWindow::setupToolbars()
          tr("Click mouse button and drag to select region; drag region edge to resize"));
     m_keyReference->registerMouseAction
         (tr("Multi Select"), tr("Ctrl+Click+Drag"),
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
          tr("Cmd-click mouse button and drag to select an additional region")
 #else
          tr("Ctrl-click mouse button and drag to select an additional region")
@@ -5399,7 +5399,7 @@ MainWindow::getReleaseText() const
     version = tr("Release %1").arg(SV_VERSION);
 
     QString archtag;
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
 #if (defined(__aarch64__) || defined(__arm__) || defined(_M_ARM64))
     archtag = " (arm64)";
 #elif (defined(__x86_64__) || defined(__i386__) || defined(_M_IX86) || defined(_M_X64))

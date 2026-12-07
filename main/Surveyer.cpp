@@ -109,7 +109,7 @@ Surveyer::finished()
 #ifdef Q_OS_WIN32
         platformarg = "win32";
 #else
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
         platformarg = "osx";
 #else
         platformarg = "posix";

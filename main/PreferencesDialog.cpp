@@ -284,7 +284,7 @@ PreferencesDialog::PreferencesDialog(QWidget *parent) :
     connect(showSplash, SIGNAL(stateChanged(int)),
             this, SLOT(showSplashChanged(int)));
 
-#ifndef Q_OS_MAC
+#ifndef Q_OS_MACOS
     QComboBox *bgMode = new QComboBox;
     int bg = prefs->getPropertyRangeAndValue("Background Mode", &min, &max,
                                              &deflt);
@@ -300,7 +300,7 @@ PreferencesDialog::PreferencesDialog(QWidget *parent) :
 
     settings.beginGroup("Preferences");
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     m_retina = settings.value("scaledHiDpi", true).toBool();
     QCheckBox *retina = new QCheckBox;
     retina->setCheckState(m_retina ? Qt::Checked : Qt::Unchecked);
@@ -396,14 +396,14 @@ PreferencesDialog::PreferencesDialog(QWidget *parent) :
     frame->setLayout(subgrid);
     row = 0;
 
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     if (devicePixelRatio() > 1) {
         subgrid->addWidget(new QLabel(tr("Draw layers at Retina resolution:")), row, 0);
         subgrid->addWidget(retina, row++, 1, 1, 1);
     }
 #endif
 
-#ifndef Q_OS_MAC
+#ifndef Q_OS_MACOS
     subgrid->addWidget(new QLabel(tr("%1:").arg(prefs->getPropertyLabel
                                                 ("Background Mode"))),
                        row, 0);
@@ -1016,7 +1016,7 @@ PreferencesDialog::applyClicked()
     settings.setValue("audio-record-device" + suffix, deviceName.c_str());
     
     settings.setValue("locale", m_currentLocale);
-#ifdef Q_OS_MAC
+#ifdef Q_OS_MACOS
     settings.setValue("scaledHiDpi", m_retina);
 #endif
     settings.setValue("spectrogram-colour", m_spectrogramGColour);
