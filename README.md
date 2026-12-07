@@ -50,8 +50,8 @@ Professor Mark Sandler for initiating and supporting the project.
 The 4.3 to 4.5 releases were developed by Chris Cannam at Particular
 Programs Ltd.
 
-The 5.0 release was supported once again by the Centre for Digital
-Music at Queen Mary University of London.
+The 5.0 to 5.2 releases were supported once again by the Centre for
+Digital Music at Queen Mary University of London.
 
 If you would like to sponsor future general development of Sonic
 Visualiser, or if you need something specific and have funding
