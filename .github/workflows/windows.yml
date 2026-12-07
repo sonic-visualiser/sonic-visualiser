@@ -5,25 +5,25 @@ on: [push, pull_request]
 jobs:
   build:
 
-    runs-on: windows-2019
+    runs-on: windows-2022
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
     - uses: ProjectSavanna/setup-sml@v1.2.0
       with:
         smlnj-version: '110.99.4'
-    - uses: actions/setup-python@v1
+    - uses: actions/setup-python@v6
       with:
         python-version: '3.x'
-    - uses: jurplel/install-qt-action@v3
+    - uses: jurplel/install-qt-action@v4
       with:
-        version: '6.6.1'
+        version: '6.12.1'
         host: 'windows'
         target: 'desktop'
-        arch: 'win64_msvc2019_64'
+        arch: 'win64_msvc2022_64'
     - uses: ilammy/msvc-dev-cmd@v1
       with:
-        vsversion: '2019'
+        vsversion: '2022'
 
     - name: install-meson
       run: pip install meson ninja
@@ -36,7 +36,7 @@ jobs:
 
     - name: copy-qt-etc
       run: |
-          foreach ($lib in 'Core','Gui','Widgets','Network','Xml','Svg','Test') { copy "..\Qt\6.6.1\msvc2019_64\bin\Qt6$lib.dll" build }
+          foreach ($lib in 'Core','Gui','Widgets','Network','Xml','Svg','Test') { copy "$env:QT_ROOT_DIR\bin\Qt6$lib.dll" build }
           cp sv-dependency-builds\win64-msvc\lib\libsndfile-1.dll build
 
     - name: build
@@ -44,4 +44,3 @@ jobs:
 
     - name: test
       run: meson test -C build
-      
