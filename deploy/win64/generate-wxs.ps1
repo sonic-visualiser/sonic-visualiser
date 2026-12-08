@@ -2,7 +2,7 @@
 Set-StrictMode -Version 2.0
 $ErrorActionPreference = "Stop"
 
-$redist_parent_dir = "C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\"
+$redist_parent_dir = "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\"
 
 $redists = @(Get-ChildItem -Path $redist_parent_dir -Name -Include 14.* -Attributes Directory)
 
@@ -18,7 +18,7 @@ $wxs = "deploy\win64\sonic-visualiser.wxs"
 
 $in = "$wxs.in"
 
-$redist_dir="$redist_parent_dir\$redist_ver\x64\Microsoft.VC142.CRT"
+$redist_dir="$redist_parent_dir\$redist_ver\x64\Microsoft.VC143.CRT"
 
 echo "Generating $wxs..."
 echo " ...for SV version $version"

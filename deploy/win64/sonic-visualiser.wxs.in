@@ -15,7 +15,7 @@
         Id="*"
         Keywords="Installer"
         Description="Sonic Visualiser 64-bit Installer" 
-        Comments="Copyright (c) 2021 Chris Cannam, Queen Mary University of London, and others."
+        Comments="Copyright (c) 2026 Chris Cannam, Queen Mary University of London, and others."
         Manufacturer="sonicvisualiser.org" 
         InstallerVersion="200"
         Languages="1033" 
@@ -203,8 +203,8 @@
 
             <!-- Redistributables are handled by the Visual Studio
                  installer (a separate program from VS itself) and are
-                 installed into C:\Program Files (x86)\Microsoft
-                 Visual Studio\2019\Community\VC\Redist\MSVC\...  NB
+                 installed into C:\Program Files\Microsoft
+                 Visual Studio\2022\Community\VC\Redist\MSVC\...  NB
                  this is not the same thing as the Windows SDKs, which
                  consist of build tools etc - they have their own
                  installers and get installed by default to C:\Program
@@ -213,24 +213,44 @@
             <File
                 Id="concrt140"
                 Name="concrt140.dll"
-                Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\concrt140.DLL"
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\concrt140.DLL"
                 KeyPath="yes"/>
             <File
                 Id="msvcp140"
                 Name="msvcp140.dll"
-                Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\msvcp140.DLL"/>
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140.DLL"/>
+            <File
+                Id="msvcp140_1"
+                Name="msvcp140_1.dll"
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_1.DLL"/>
+            <File
+                Id="msvcp140_2"
+                Name="msvcp140_2.dll"
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_2.DLL"/>
+            <File
+                Id="msvcp140_atomic_wait"
+                Name="msvcp140_atomic_wait.dll"
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_atomic_wait.DLL"/>
+            <File
+                Id="msvcp140_codecvt_ids"
+                Name="msvcp140_codecvt_ids.dll"
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_codecvt_ids.DLL"/>
             <File
                 Id="vccorlib140"
                 Name="vccorlib140.dll"
-                Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\vccorlib140.DLL"/>
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vccorlib140.DLL"/>
             <File
                 Id="vcruntime140"
                 Name="vcruntime140.dll"
-                Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\vcruntime140.DLL"/>
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vcruntime140.DLL"/>
             <File
                 Id="vcruntime140_1"
                 Name="vcruntime140_1.dll"
-                Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\vcruntime140_1.DLL"/>
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vcruntime140_1.DLL"/>
+            <File
+                Id="vcruntime140_threads"
+                Name="vcruntime140_threads.dll"
+                Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vcruntime140_threads.DLL"/>
           </Component>
 
 	  <Directory Id="Platforms" Name="platforms">
@@ -274,35 +294,42 @@
             <Component Win64="yes"
                 Id="Piper64"
                 Guid="6385BD86-A5D3-4C77-AD41-B2DCA5B34E48">
-	      <File
-		  Id="piperconv64"
-		  Name="piper-convert.exe"
-		  Source="build_win64\piper-convert.exe"/>
-	      <File
-		  Id="piper64"
-		  Name="piper-vamp-simple-server.exe"
-		  Source="build_win64\piper-vamp-simple-server.exe"/>
-              <File
-                  Id="concrt140h"
-                  Name="concrt140.dll"
-                  Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\concrt140.DLL"
-                  KeyPath="yes"/>
               <File
                   Id="msvcp140h"
                   Name="msvcp140.dll"
-                  Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\msvcp140.DLL"/>
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140.DLL"/>
+              <File
+                  Id="msvcp140_1h"
+                  Name="msvcp140_1.dll"
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_1.DLL"/>
+              <File
+                  Id="msvcp140_2h"
+                  Name="msvcp140_2.dll"
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_2.DLL"/>
+              <File
+                  Id="msvcp140_atomic_waith"
+                  Name="msvcp140_atomic_wait.dll"
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_atomic_wait.DLL"/>
+              <File
+                  Id="msvcp140_codecvt_idsh"
+                  Name="msvcp140_codecvt_ids.dll"
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140_codecvt_ids.DLL"/>
               <File
                   Id="vccorlib140h"
                   Name="vccorlib140.dll"
-                  Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\vccorlib140.DLL"/>
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vccorlib140.DLL"/>
               <File
                   Id="vcruntime140h"
                   Name="vcruntime140.dll"
-                  Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\vcruntime140.DLL"/>
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vcruntime140.DLL"/>
               <File
                   Id="vcruntime140_1h"
                   Name="vcruntime140_1.dll"
-                  Source="C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC142.CRT\vcruntime140_1.DLL"/>
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vcruntime140_1.DLL"/>
+              <File
+                  Id="vcruntime140_threadsh"
+                  Name="vcruntime140_threads.dll"
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\vcruntime140_threads.DLL"/>
 	    </Component>
             <Component Win64="yes"
                 Id="Piper32"
