@@ -29,7 +29,7 @@ if "%ARG%" == "sign" (
 @   echo NOTE: starting by codesigning an unrelated executable, so we know
 @   echo NOTE: whether it'll work before doing the entire build
 copy sv-dependency-builds\win64-msvc\bin\capnp.exe signtest.exe
-signtool sign /v /n "%NAME%" /t http://time.certum.pl /fd sha1 /a signtest.exe
+signtool sign /v /n "%NAME%" /t http://time.certum.pl /fd certHash /a signtest.exe
 if errorlevel 1 exit /b %errorlevel%
 signtool verify /pa signtest.exe
 if errorlevel 1 exit /b %errorlevel%
