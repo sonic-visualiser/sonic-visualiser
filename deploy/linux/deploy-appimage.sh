@@ -76,7 +76,7 @@ add_dependencies "build/$checker"
 add_dependencies "build/$piper"
 add_dependencies "build/$convert"
 
-qtplugins="gif icns ico jpeg tga tiff wbmp webp cocoa minimal offscreen wayland xcb"
+qtplugins="gif icns ico jpeg tga tiff wbmp webp cocoa minimal offscreen xcb wayland wayland-generic wayland-egl opensslbackend"
 qtlibdirs="/usr/lib/x86_64-linux-gnu/qt6 /usr/lib/x86_64-linux-gnu/qt /usr/lib/qt6 /usr/lib/qt"
 
 QTDIR=${QTDIR:-}
@@ -102,6 +102,26 @@ for plug in $qtplugins; do
             fi
         fi
     done
+done
+
+# For Qt TLS backend
+ssllibs="libssl.so.3 libcrypto.so.3"
+ssllibdirs="/usr/lib/x86_64-linux-gnu /usr/lib64 /usr/lib"
+
+for name in $ssllibs; do
+    lib=""
+    for libdir in $ssllibdirs; do
+        if [ -f "$libdir/$name" ]; then
+            lib="$libdir/$name"
+            break
+        fi
+    done
+    if [ -z "$lib" ]; then
+        echo "ERROR: $name not found - required for TLS support" 1>&2
+        exit 1
+    fi
+    cp -Lv "$lib" "$targetdir/usr/lib/"
+    chmod +x "$targetdir/usr/lib/$name"
 done
 
 cp "$program.desktop" "$targetdir/"
