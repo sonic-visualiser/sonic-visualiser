@@ -76,7 +76,7 @@ add_dependencies "build/$checker"
 add_dependencies "build/$piper"
 add_dependencies "build/$convert"
 
-qtplugins="gif icns ico jpeg tga tiff wbmp webp cocoa minimal offscreen xcb wayland wayland-generic wayland-egl opensslbackend"
+qtplugins="qgif qicns qico qjpeg qtga qtiff qwbmp qwebp qcocoa qminimal qoffscreen qxcb qwayland xdg-shell qopensslbackend"
 qtlibdirs="/usr/lib/x86_64-linux-gnu/qt6 /usr/lib/x86_64-linux-gnu/qt /usr/lib/qt6 /usr/lib/qt"
 
 QTDIR=${QTDIR:-}
@@ -86,7 +86,7 @@ fi
 
 for plug in $qtplugins; do
     for libdir in $qtlibdirs; do
-        lib=$(find $libdir/plugins -name libq$plug.so -print 2>/dev/null || true)
+        lib=$(find $libdir/plugins -name lib$plug.so -print 2>/dev/null || true)
         if [ -n "$lib" ]; then
             if [ -f "$lib" ]; then
                 subdir=$(basename $(dirname $lib))
