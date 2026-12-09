@@ -76,7 +76,7 @@ add_dependencies "build/$checker"
 add_dependencies "build/$piper"
 add_dependencies "build/$convert"
 
-qtplugins="qgif qicns qico qjpeg qtga qtiff qwbmp qwebp qcocoa qminimal qoffscreen qxcb qwayland qwayland-generic qwayland-egl xdg-shell qopensslbackend"
+qtplugins="qgif qicns qico qjpeg qtga qtiff qwbmp qwebp qcocoa qminimal qoffscreen qxcb qopensslbackend"
 qtlibdirs="/usr/lib/x86_64-linux-gnu/qt6 /usr/lib/x86_64-linux-gnu/qt /usr/lib/qt6 /usr/lib/qt"
 
 QTDIR=${QTDIR:-}

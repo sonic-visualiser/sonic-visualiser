@@ -26,7 +26,6 @@ RUN apt-get update && \
     qt6-pdf-dev \
     qt6-base-dev-tools \
     libqt6svg6-dev \
-    qt6-wayland \
     raptor2-utils \
     git \
     mercurial \
