@@ -295,6 +295,19 @@
                 Id="Piper64"
                 Guid="6385BD86-A5D3-4C77-AD41-B2DCA5B34E48">
               <File
+                  Id="piperconv64"
+                  Name="piper-convert.exe"
+                  Source="build_win64\piper-convert.exe"/>
+	      <File
+		  Id="piper64"
+		  Name="piper-vamp-simple-server.exe"
+		  Source="build_win64\piper-vamp-simple-server.exe"/>
+              <File
+                  Id="concrt140h"
+                  Name="concrt140.dll"
+                  Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\concrt140.DLL"
+                  KeyPath="yes"/>
+              <File
                   Id="msvcp140h"
                   Name="msvcp140.dll"
                   Source="C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\@REDIST_VER@\x64\Microsoft.VC143.CRT\msvcp140.DLL"/>
